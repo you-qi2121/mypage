@@ -5,3 +5,5 @@
 
 /* Research overview and source-linked foam illustration. */
 .atlas-link{display:flex;align-items:center;gap:18px}.atlas-link img{display:block;width:64px;height:64px;object-fit:contain}.atlas-link>div{line-height:1.6}.research-overview{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}.research-prose p{margin:0 0 1.5em}.research-prose p:last-child{margin-bottom:0}.foam-figure{margin:0;padding-top:5px}.foam-figure img{display:block;width:100%;height:auto}.foam-figure figcaption{font:12px/1.7 system-ui,sans-serif;color:var(--muted);margin-top:15px}.foam-figure a:focus-visible{display:block}@media(max-width:850px){.research-overview{grid-template-columns:1fr}.foam-figure{width:min(100%,400px);justify-self:center}.atlas-link{gap:12px}}
+
+.research-overview:has(.equation-figure){display:block}.equation-figure{width:100%;max-width:800px;margin:32px auto 0;padding:20px 0}.equation-figure figcaption{max-width:680px;margin:18px auto 0;text-align:center}
