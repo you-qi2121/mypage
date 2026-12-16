@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-labelledby="title desc">
+<title id="title">Foams and p-differentials</title>
+<desc id="desc">Schematic of three oriented facets labeled a, b, and a+b meeting at a singular seam. In characteristic p, the differential on the associated state spaces has degree two and its pth power is zero. Inspired by Symmetries of gl N foams, sections 2.1 and 4.3.</desc>
+<defs><linearGradient id="blue" x1="0" x2="1"><stop stop-color="#c7dbe2" stop-opacity=".28"/><stop offset="1" stop-color="#6f9caf" stop-opacity=".65"/></linearGradient><linearGradient id="gold" x1="0" x2="1"><stop stop-color="#d5bd8a" stop-opacity=".6"/><stop offset="1" stop-color="#ece1c6" stop-opacity=".3"/></linearGradient><linearGradient id="sage" x1="0" x2="1"><stop stop-color="#89a69b" stop-opacity=".5"/><stop offset="1" stop-color="#dce6df" stop-opacity=".4"/></linearGradient><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M1 1 L5 3.5 L1 6" fill="none" stroke="#31566b" stroke-width="1.1"/></marker></defs>
+<g stroke-linejoin="round" stroke-width="2">
+<path d="M300 120 C350 90 401 83 454 104 L454 304 C402 283 350 290 300 320Z" fill="url(#gold)" stroke="#9d8452"/>
+<path d="M300 120 C244 100 196 56 135 72 L135 272 C196 256 244 300 300 320Z" fill="url(#blue)" stroke="#557e91"/>
+<path d="M300 120 C278 161 226 171 196 202 L196 402 C226 371 278 361 300 320Z" fill="url(#sage)" stroke="#67877b"/>
+<path d="M300 120 L300 320" stroke="#294653" stroke-width="3" fill="none"/>
+<path d="M188 80 Q220 85 243 100 M350 99 Q380 90 409 93 M254 165 Q239 175 224 183" fill="none" stroke="#31566b" marker-end="url(#arrow)"/>
+<path d="M188 280 Q220 285 243 300 M350 299 Q380 290 409 293 M254 365 Q239 375 224 383" fill="none" stroke="#31566b" marker-end="url(#arrow)"/>
+</g>
+<g font-family="Georgia,serif" font-size="25" font-style="italic" fill="#31566b"><text x="189" y="196">a</text><text x="376" y="213">b</text><text x="218" y="300">a+b</text></g>
+<g font-family="Georgia,serif" fill="#31566b" text-anchor="middle"><text x="300" y="35" font-size="24">Foams and p-differentials</text><text x="300" y="450" font-size="25">∂<tspan dy="-10" font-size="16">p</tspan><tspan dy="10"> = 0</tspan><tspan dx="28" font-size="18">char k = p</tspan><tspan dx="24" font-size="18">deg ∂ = 2</tspan></text></g></svg>
